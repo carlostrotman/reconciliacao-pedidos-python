@@ -1,0 +1,45 @@
+﻿id_pedido;tipo_divergencia;valor_origem;valor_destino
+10001;dif_cliente;542;565
+10002;duplicado_identico_no_destino;1 linha;2 linhas idênticas
+10003;dif_cliente;528;551
+10010;fantasma_no_destino;(excluído na origem);CANCELADO | 3676.05
+10020;dif_valor;2448.01;2447.98
+10022;dif_data;2026-06-30 02:47 UTC;2026-06-24 22:47 UTC
+10022;dif_status;CANCELADO;ENVIADO
+10023;dif_data;2026-05-25 11:30 UTC;2026-05-19 02:30 UTC
+10024;fantasma_no_destino;(excluído na origem);PAGO | 4785.77
+10026;fantasma_no_destino;(excluído na origem);ENVIADO | 1402.95
+10028;ausente_no_destino;PAGO | 2496.64;(não existe)
+10031;dif_valor;1178.43;1178.42
+10032;duplicado_no_destino;CANCELADO | 5049.10;(2 linhas conflitantes)
+10038;fantasma_no_destino;(excluído na origem);ENTREGUE | 2243.24
+10045;dif_valor;1700.76;1700.77
+10050;dif_data;2026-05-30 11:09 UTC;2026-05-25 00:09 UTC
+10050;dif_status;PAGO;CANCELADO
+10050;dif_valor;3674.19;3563.92
+10053;dif_data;2026-06-28 14:52 UTC;2026-07-10 14:52 UTC
+10054;empate_na_origem;(2 eventos no mesmo minuto);PAGO | 4096.05
+10056;fantasma_no_destino;(excluído na origem);CANCELADO | 4162.75
+10060;dif_data;2026-06-13 16:58 UTC;2026-07-20 16:58 UTC
+10064;dif_valor;(vazio);0.00
+10075;dif_data;2026-06-05 08:56 UTC;2026-05-29 18:56 UTC
+10075;dif_valor;3724.27;3896.37
+10079;duplicado_no_destino;ENVIADO | 516.00;(2 linhas conflitantes)
+10080;ausente_no_destino;PAGO | 2047.36;(não existe)
+10084;dif_data;2026-06-15 19:37 UTC;2026-06-10 23:37 UTC
+10084;dif_valor;761.05;815.50
+10093;dif_data;2026-07-10 11:53 UTC;2026-07-06 02:53 UTC
+10093;dif_status;ENTREGUE;PAGO
+10098;dif_valor;(vazio);0.00
+10099;ausente_no_destino;ENTREGUE | 190.47;(não existe)
+10105;empate_na_origem;(2 eventos no mesmo minuto);ENVIADO | 6615.23
+10107;dif_data;2026-06-09 02:31 UTC;2026-06-06 20:31 UTC
+10107;dif_status;CANCELADO;ENVIADO
+10116;ausente_no_destino;PAGO | 5031.75;(não existe)
+10119;dif_valor;(vazio);0.00
+10127;duplicado_no_destino;ENVIADO | 4688.94;(2 linhas conflitantes)
+10129;dif_data;2026-07-01 00:27 UTC;2026-07-21 00:27 UTC
+10135;ausente_no_destino;ENVIADO | 1407.42;(não existe)
+10140;dif_cliente;510;533
+10141;dif_valor;2840.77;2840.78
+10149;empate_na_origem;(2 eventos no mesmo minuto);CANCELADO | 3649.10
